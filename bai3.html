@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3 - Menu VCI</title>
+    <style>
+        header {
+            background-color: #f4f3db;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        header img {
+            width: 110px;
+            display: block;
+            margin: 0px auto;
+        }
+
+        header p {
+            color: #19a94a;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-bottom: 0;
+            font-size: 13px;
+        }
+
+        nav {
+            text-align: center;
+            border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc;
+            margin-top: 5px;
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+        }
+
+        nav ul li:not(:last-child)::after {
+            content: "|";
+            color: #ccc;
+            margin: 0 6px;
+        }
+
+        nav ul li a:link {
+            color: blue;
+            text-decoration: none;
+        }
+
+        nav ul li a:visited {
+            color: green;
+        }
+
+        nav ul li a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo VCI">
+        <p>Trường Cao Đẳng Công Thương Việt Nam</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">TRANG CHỦ</a></li>
+            <li><a href="#lienhe">LIÊN HỆ</a></li>
+            <li><a href="#gioithieu">GIỚI THIỆU</a></li>
+            <li><a href="#gopy">GÓP Ý</a></li>
+            <li><a href="#hoidap">HỎI ĐÁP</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>

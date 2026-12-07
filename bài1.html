@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1 - Box Model</title>
+    <style>
+
+        div {
+            background-color: blue; /* Màu nền xanh dương */
+            overflow: hidden; /* Giúp thẻ div ôm trọn phần lề (margin) của ảnh bên trong */
+        }
+
+
+        img {
+            width: 200px; /* Chiều rộng 200px */
+            background-color: red; /* Màu nền đỏ (hiện ra ở phần vùng đệm padding) */
+            
+
+            margin-top: 10px;
+            margin-bottom: 10px;
+            margin-right: 30px;
+            margin-left: 30px;
+
+
+            border: 5px solid red;
+
+
+            padding-right: 30px;
+            padding-bottom: 40px;
+            padding-left: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <!-- Bạn thay "ten-anh.jpg" bằng đường dẫn hoặc tên file ảnh thực tế của bạn nhé -->
+        <img src="anh.png" alt="Ảnh bìa sách">
+    </div>
+
+</body>
+</html>
